@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1,
+    "title": "Подготовить смету по объекту №14",
+    "employee_id": 1,
+    "object_id": 14,
+    "deadline": "2026-12-20",
+    "status": "in_progress"
+  }
+]
