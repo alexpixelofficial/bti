@@ -1,8 +1,58 @@
 [
-  {
-    "id": 1,
-    "fio": "Иванов Иван Иванович",
-    "position": "Инженер",
-    "phone": "+7 (999) 000-00-00"
-  }
+    {
+        "id": 1797401431,
+        "fio": "Михайлов Алексей Сергеевич",
+        "position": "Системный администратор",
+        "phone": "89046682306",
+        "email": "alexpixel91@yandex.ru"
+    },
+    {
+        "id": 1797401475,
+        "fio": "Иванов Виталий Валерьевич",
+        "position": "Директор",
+        "phone": "",
+        "email": "vivankanash@mail.ru"
+    },
+    {
+        "id": 1797401516,
+        "fio": "Михайлова Марина Николаевна",
+        "position": "Главный бухгалтер",
+        "phone": "",
+        "email": "tehkanash@mail.ru"
+    },
+    {
+        "id": 1797401554,
+        "fio": "Поляков Дмитрий",
+        "position": "Камеральные работы,топография",
+        "phone": "",
+        "email": "dimapolyakov_btikr@mail.ru"
+    },
+    {
+        "id": 1797401586,
+        "fio": "Алексеева Ольга",
+        "position": "Кадастровый инженер",
+        "phone": "",
+        "email": "oalekseeva_btikr@mail.ru"
+    },
+    {
+        "id": 1797401612,
+        "fio": "Никтитина Ольга",
+        "position": "Кадастровый инженер",
+        "phone": "",
+        "email": "onikitina_btikr@mail.ru"
+    },
+    {
+        "id": 1797401646,
+        "fio": "Фомин Руслан",
+        "position": "Геодезист",
+        "phone": "",
+        "email": "rfomin_btikr@mail.ru"
+    },
+    {
+        "id": 1797405701,
+        "fio": "Малова Елена",
+        "position": "Секетарь",
+        "phone": "",
+        "email": "svasileva_btikr@mail.ru"
+    }
 ]
